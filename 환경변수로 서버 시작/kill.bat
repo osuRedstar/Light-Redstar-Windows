@@ -121,8 +121,8 @@ taskkill /f /im nginx.exe
 taskkill /f /im redis-server.exe
 taskkill /f /im python.exe
 ::taskkill /f /im bash.exe
-taskkill /f /im api
-taskkill /f /im frontend
+wsl pkill -9 -x API
+wsl pkill -9 -x frontend
 taskkill  /f /im cheesegull.exe
 echo 牟式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式式
 echo 弛
