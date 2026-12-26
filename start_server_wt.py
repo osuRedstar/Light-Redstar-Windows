@@ -31,6 +31,7 @@ SERVERS = [
     ("discord.aodd.moe", r"B:\초보의 봇 2\discord.aodd.moe",            "py main.py"),
     ("mistserver",       r"C:\Program Files\MistServer\bin",            r".\MistController.exe"),
     ("iperf3",           r"C:\iperf-3.19",                              r".\iperf3.exe -s"),
+    ("gomail",           r"C:\Users\Administrator\Downloads\smtp_go",   r".\mailserver.exe"),
     ("mvno",             r"A:\mvnopricetracker",                        r".\mvno-tracker.exe"),
 ]
 
